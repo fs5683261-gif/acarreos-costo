@@ -1,0 +1,11 @@
+1. Descomposición A+B_O+q0*B_∅: OK (1093 palabras, L<=6)
+2. Ley de composición: OK (7108 particiones)
+3a. Identidad: OK (36 ternas distintas, L<=5)
+3b. Asociatividad de ⊗: OK (46656 ternas)
+3c. Asociatividad en todo el espacio (147³): OK (3176523 ternas)
+4. Suficiencia (misma terna -> mismo comportamiento): OK
+5. Minimalidad:
+   R necesaria: ('O', 'Z') -> ('Z', 1, 0), delta=0; ('Z', 'O') -> ('O', 1, 0), delta=1
+   K necesaria: ('O',) -> ('O', 1, 0); ('O', 'O') -> ('O', 2, 0)
+   J necesaria: ('I',) -> ('∅', 0, 1); ('I', 'I') -> ('∅', 0, 2)
+6. R ≡ (δ(0),δ(1)) con (1,0) imposible: True; (K,J) no determina R: True

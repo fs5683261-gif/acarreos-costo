@@ -1,0 +1,6 @@
+1. Ternas de una letra S(Z)=(Z,0,0), S(I)=(∅,0,1), S(O)=(O,1,0): OK
+2. Transición por arriba (forma cerrada = ⊗): OK (36 estados, 3 símbolos)
+3. Recorrido por arriba = terna directa: OK (1093 palabras, L<=6)
+4. Transición por abajo (forma cerrada = ⊗): OK (36 estados, 3 símbolos)
+5. Recorrido por abajo = terna directa: OK (1093 palabras, L<=6)
+6. Ejemplo O·I·Z·I: ('∅', 0, 0) -> ('O', 1, 0) -> ('O', 2, 0) -> ('Z', 2, 0) -> ('Z', 2, 0); directo ('Z', 2, 0); C(0)=2, C(1)=2

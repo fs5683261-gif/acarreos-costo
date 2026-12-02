@@ -1,0 +1,5 @@
+1. F(X,q) = (L-m) + m*q: OK (127 componentes, L<=6)
+2. C(q0,w) = Σ F(Xi): OK (6560 casos, L<=7)
+3. K, J, R desde componentes: OK
+4. Fusión de componentes: OK (24604 particiones)
+5. Puente C(q0,uv) = C(q0,u) + C(δ_u(q0),v): OK (14216 particiones)

@@ -1,0 +1,8 @@
+1a. k=4,b=3 un escalón: OK (538084 palabras, L<=3)
+1b. k=5,b=3 símbolo s=2 (2, 0, 0, 0, 0): f(q)=(0, 1, 1, 1, 2) (dos saltos: rompe el lema)
+2a. k=4,b=2 contracción D_2<=1: OK (89905 palabras)
+2b. k=4,b=2 cola B(q) un escalón: OK (89905 palabras)
+3a. k=3,b=2 δ salta <=> m=L: OK (37449 palabras, L<=5)
+3b. k=3,b=2 resumen reducido: OK (37449 palabras)
+3a. k=3,b=3 δ salta <=> m=L: OK (20440 palabras, L<=3)
+3b. k=3,b=3 resumen reducido: OK (20440 palabras)

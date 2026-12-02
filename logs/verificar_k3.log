@@ -1,0 +1,15 @@
+0. b=3, dos operandos, q en {0,1}:
+   s=0: f(q)=(0, 0) -> Z (mata)
+   s=1: f(q)=(0, 0) -> Z (mata)
+   s=2: f(q)=(0, 1) -> I (propaga)
+   s=3: f(q)=(1, 1) -> O (genera)
+   s=4: f(q)=(1, 1) -> O (genera)
+   barrera (salida 0 para todo q en {0,1}): [(0, 0), (0, 1), (1, 0)]
+1. b=2: F_X escalón con (q*,m) de la regla: OK (37449 palabras, L<=5)
+2. b=2: barreras (salida 0 para todo q): []
+3. b=2: resumen cerrado bajo composición: OK (22737 particiones, L<=4)
+1. b=3: F_X escalón con (q*,m) de la regla: OK (551881 palabras, L<=4)
+2. b=3: barreras (salida 0 para todo q): [(0, 0, 0)]
+   factorización: OK (61320 casos, L<=3)
+3. b=3: resumen cerrado bajo composición: OK (80974 particiones, L<=3)
+4. k=4, b=2, símbolo s=1 (1, 0, 0, 0): f(q)=(0, 1, 1, 2) (saltos en q=1 y q=3: el lema se rompe en k=b+2)
